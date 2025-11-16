@@ -1,0 +1,17 @@
+my_soc
+
+my_soc is my first Security Operations Center (propably too much said)
+Main intention was to learn coding in python and cyber security in one project
+
+my_soc.py is the main file which startds the functions
+
+file_monitor.py watches a selected path (input necessary) and recognizes new files, changes, movement and deletes
+process_monitor.py has several functions
+- cpu-usage in percent
+- all currently running processes
+- processes with high amount of memory usage
+- processes with unusual names
+network_monitor.py surveys the traffic via ethernet and wlan, warns in case of high usage
+
+logger.py documents all monitored events in logdata.log, warns if necessary
+
